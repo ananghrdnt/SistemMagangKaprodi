@@ -1,0 +1,113 @@
+
+/* Style for the container of the login form */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Style for the login form */
+  .form {
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 800px;
+  }
+  
+  /* Style for the form header */
+  .form header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Style for the form labels */
+  .form label {
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  /* Style for the form input fields */
+  .form input[type="text"],
+  .form input[type="number"],
+  .form input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Style for the form submit button */
+  .form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Style for the form submit button on hover */
+  .form input[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+
+  .btn-back {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  /* Style for the "Back" button on hover */
+  .btn-back:hover {
+    background-color: #c82333;
+  }
+
+
+  
+  .left-inputs {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.right-inputs {
+  flex: 1;
+}
+
+/* New styles for the date input containers */
+.row {
+  display: flex;
+}
+
+.col {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.col:last-child {
+  margin-right: 0;
+}
+  
+  /* New styles for the date input containers */
+  .date-input {
+    display: flex;
+    align-items: center;
+  }
+  
+  .date-input label {
+    flex: 1;
+    text-align: right;
+    margin-right: 10px;
+  }
+  
+  .date-input input[type="date"] {
+    width: 200px; /* You can adjust the width as per your preference */
+  }

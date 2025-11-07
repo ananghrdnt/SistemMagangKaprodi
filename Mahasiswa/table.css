@@ -1,0 +1,70 @@
+/* Gaya tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+table th {
+    background-color: #333;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tr:hover {
+    background-color: #ddd;
+}
+
+/* Gaya khusus untuk tabel data magang */
+table.magang th {
+    background-color: #4CAF50;
+}
+
+table.magang td {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Gaya khusus untuk tabel penugasan yang sudah selesai */
+table.penugasan th {
+    background-color: #333;
+}
+
+table.penugasan td {
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Mengurangi ketebalan garis pembatas */
+table th,
+table td {
+    border-width: 0.5px;
+}
+
+/* beranda.css */
+/* Gaya tombol "OPEN" */
+a.open-button {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: #4CAF50; /* Warna latar belakang tombol */
+    color: white; /* Warna teks tombol */
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+  }
+  
+  a.open-button:hover {
+    background-color: #45a049; /* Warna latar belakang tombol saat dihover */
+  }
+  
